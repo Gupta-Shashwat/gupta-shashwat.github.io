@@ -55,6 +55,11 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   &::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--c, var(--be)); box-shadow: 0 0 12px var(--c, var(--be)); }
 }
 
+.card {
+  position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px;
+  background: linear-gradient(rgb(255 255 255 / .045), rgb(255 255 255 / .012)); transition: border-color .3s;
+}
+
 main > section { padding-block: clamp(44px, 7vw, 84px); }
 .hero {
   display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center;
@@ -68,5 +73,23 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   .row { margin-top: 30px; }
 }
 .sub { max-width: 34em; color: var(--muted); font-size: clamp(1.02rem, 1.4vw, 1.16rem); }
+
+.head { margin-bottom: 26px; h2 { margin-top: 14px; font-size: clamp(1.7rem, 3.2vw, 2.5rem); } }
+.nums b { background: linear-gradient(90deg, var(--c), color-mix(in oklab, var(--c), #fff 40%)); background-clip: text; color: transparent; }
+
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.project {
+  padding: 28px; --c: var(--ai);
+  & + & { --c: var(--be); }
+  .meta { color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  h3 { margin: 12px 0 8px; font-size: 1.5rem; letter-spacing: -.02em; }
+  > p { color: var(--muted); }
+}
+.nums {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px;
+  li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--muted); font-size: .8rem; line-height: 1.35; }
+  b { display: block; margin-bottom: 4px; font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; }
+}
+.tags { display: flex; flex-wrap: wrap; gap: 6px; li { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font: .74rem var(--mono); } }
 
 .foot { display: flex; justify-content: space-between; padding-block: 24px 40px; border-top: 1px solid var(--line); color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
