@@ -85,6 +85,12 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   h3 { margin: 12px 0 8px; font-size: 1.5rem; letter-spacing: -.02em; }
   > p { color: var(--muted); }
 }
+.flow {
+  display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 22px 0;
+  li { position: relative; padding: 7px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); font-size: .82rem; }
+  li + li::before { content: "→"; position: absolute; left: -18px; color: var(--dim); }
+  .on { border-color: color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); }
+}
 .nums {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px;
   li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--muted); font-size: .8rem; line-height: 1.35; }
