@@ -55,6 +55,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   &::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--c, var(--be)); box-shadow: 0 0 12px var(--c, var(--be)); }
 }
 .c-ai { --c: var(--ai); }
+.c-be { --c: var(--be); }
 
 .card {
   position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px;
