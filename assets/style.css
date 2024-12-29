@@ -56,6 +56,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 }
 .c-ai { --c: var(--ai); }
 .c-be { --c: var(--be); }
+.c-cl { --c: var(--cl); }
 
 .card {
   position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px;

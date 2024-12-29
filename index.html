@@ -73,6 +73,19 @@
     <article class="card"><b>50 MB+</b><h3>Chunked audio uploads</h3><p>Large narration files upload as stateless chunks, so a dropped connection costs one chunk, not the file.</p></article>
   </div>
 </section>
+
+<section class="wrap c-cl" id="cloud">
+  <div class="head"><p class="label">Cloud work</p><h2>Kubernetes, delivery and cost</h2></div>
+  <div class="grid">
+    <article class="card wide"><b>Azure → Kubernetes</b><h3>Platform migration</h3><p>Moved backend, frontend and archive to Kubernetes on Linode across dev, staging and production, with Helm, ArgoCD and OpenTelemetry. Later led the cluster version upgrade in a 3-person cloud team.</p></article>
+    <article class="card"><b>5 min</b><h3>Jobs under load</h3><p>PDF extraction jobs finish within 5 minutes, with KEDA scaling workers on queue depth.</p></article>
+    <article class="card"><b>$575/mo</b><h3>Scale-to-zero GPUs</h3><p>Moved the pronunciation checker to serverless GPUs that cost nothing while idle.</p></article>
+    <article class="card"><b>100%</b><h3>Cost per workload</h3><p>OpenCost splits Linode node costs per namespace and workload, adding up to the whole invoice.</p></article>
+    <article class="card"><b>~50%</b><h3>Cheaper image generation</h3><p>Image jobs moved to the OpenAI Batch API, with a multi-vendor fallback chain behind it.</p></article>
+    <article class="card"><b>5 providers</b><h3>Multi-cloud cost pilot</h3><p>Delivered the production pilot that reconciles daily spend from 5 providers against their invoices.</p></article>
+    <article class="card wide"><b>Auto recovery</b><h3>Fault-tolerant media servers</h3><p>Demand-based Azure VM scaling, GitHub Actions deploys and automatic media worker recovery behind 10,000+ interviews a month at Neusort.</p></article>
+  </div>
+</section>
 </main>
 
 <footer class="wrap foot"><span>Shashwat Gupta</span><span>Lucknow, India</span></footer>
