@@ -110,4 +110,12 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   p { color: var(--muted); font-size: .92rem; line-height: 1.5; }
 }
 
+.jobs {
+  display: grid; gap: 12px;
+  li { display: grid; grid-template-columns: 1.1fr 1.6fr auto; gap: 24px; align-items: center; padding: 20px 24px; }
+  h3 { font-size: 1.04rem; }
+  div p, time { color: var(--dim); font: .8rem var(--mono); }
+  li > p { color: var(--muted); font-size: .93rem; }
+  time { white-space: nowrap; }
+}
 .foot { display: flex; justify-content: space-between; padding-block: 24px 40px; border-top: 1px solid var(--line); color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
