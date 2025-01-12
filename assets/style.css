@@ -118,4 +118,10 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   li > p { color: var(--muted); font-size: .93rem; }
   time { white-space: nowrap; }
 }
+.kit {
+  margin: 0;
+  div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 0; border-top: 1px solid var(--line); }
+  dt { width: 110px; color: var(--dim); font: .74rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+  dd { margin: 0; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); font-size: .86rem; }
+}
 .foot { display: flex; justify-content: space-between; padding-block: 24px 40px; border-top: 1px solid var(--line); color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
