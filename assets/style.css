@@ -124,4 +124,17 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   dt { width: 110px; color: var(--dim); font: .74rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
   dd { margin: 0; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); font-size: .86rem; }
 }
+.edu {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  .card { display: flex; align-items: center; gap: 20px; padding: 22px 24px; }
+  b { font-size: 2rem; font-weight: 800; letter-spacing: -.03em; background: linear-gradient(90deg, var(--ai), var(--be)); background-clip: text; color: transparent; }
+  p { color: var(--muted); font-size: .92rem; }
+}
+.contact {
+  text-align: center; padding-block: clamp(64px, 10vw, 120px);
+  background: radial-gradient(560px 260px at 50% 55%, rgb(79 224 192 / .08), transparent 70%);
+  h2 { margin: 16px 0 14px; font-size: clamp(2.4rem, 6vw, 4.4rem); background: linear-gradient(#fff, #8d94a2); background-clip: text; color: transparent; }
+  .row { justify-content: center; margin-top: 30px; }
+}
+.mail { font: clamp(1rem, 2.2vw, 1.3rem) var(--mono); text-decoration-color: var(--dim); text-underline-offset: 6px; }
 .foot { display: flex; justify-content: space-between; padding-block: 24px 40px; border-top: 1px solid var(--line); color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
