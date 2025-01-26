@@ -77,6 +77,12 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
 }
 .sub { max-width: 34em; color: var(--muted); font-size: clamp(1.02rem, 1.4vw, 1.16rem); }
 
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 20px; background: var(--panel);
+  li { padding: 22px 24px; color: var(--muted); font-size: .88rem; line-height: 1.45; }
+  li + li { border-left: 1px solid var(--line); }
+  b { display: block; margin-bottom: 6px; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; background: linear-gradient(#fff, #9aa1ae); background-clip: text; color: transparent; }
+}
 .head { margin-bottom: 26px; h2 { margin-top: 14px; font-size: clamp(1.7rem, 3.2vw, 2.5rem); } }
 :is(.grid, .nums) b { background: linear-gradient(90deg, var(--c), color-mix(in oklab, var(--c), #fff 40%)); background-clip: text; color: transparent; }
 
