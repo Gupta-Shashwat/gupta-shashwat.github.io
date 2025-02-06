@@ -165,3 +165,18 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
 }
 .mail { font: clamp(1rem, 2.2vw, 1.3rem) var(--mono); text-decoration-color: var(--dim); text-underline-offset: 6px; }
 .foot { display: flex; justify-content: space-between; padding-block: 24px 40px; border-top: 1px solid var(--line); color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+
+@media (width <= 960px) {
+  .hero, .projects { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(2, 1fr); li:nth-child(3) { border-left: 0; } li:nth-child(n + 3) { border-top: 1px solid var(--line); } }
+  .jobs li { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (width <= 760px) { .links { display: none; } }
+@media (width <= 600px) {
+  .grid, .edu { grid-template-columns: 1fr; }
+  .grid .wide { grid-column: auto; }
+  .nums { grid-template-columns: 1fr; }
+  .project { padding: 22px; }
+  .kit dt { width: 100%; }
+}
