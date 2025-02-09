@@ -31,6 +31,7 @@
     <p class="sub">Nearly three years shipping production systems at Creatium and Neusort, from design to deployment and monitoring.</p>
     <div class="row">
       <a class="btn light" href="#projects">See projects</a>
+      <button class="btn" type="button" data-copy="stgupta9935@gmail.com">Copy email</button>
       <a class="btn" href="https://linkedin.com/in/shashwatgupta9935" rel="me">LinkedIn</a>
       <a class="btn" href="https://github.com/gupta-shashwat" rel="me">GitHub</a>
     </div>
@@ -145,6 +146,7 @@
   <h2>Get in touch</h2>
   <a class="mail" href="mailto:stgupta9935@gmail.com">stgupta9935@gmail.com</a>
   <div class="row">
+    <button class="btn light" type="button" data-copy="stgupta9935@gmail.com">Copy email</button>
     <a class="btn" href="https://linkedin.com/in/shashwatgupta9935" rel="me">LinkedIn</a>
     <a class="btn" href="https://github.com/gupta-shashwat" rel="me">GitHub</a>
   </div>
@@ -152,5 +154,13 @@
 </main>
 
 <footer class="wrap foot"><span>Shashwat Gupta</span><span>Lucknow, India</span></footer>
+
+<script type="module">
+for (const b of document.querySelectorAll('[data-copy]')) {
+  b.addEventListener('click', () => navigator.clipboard.writeText(b.dataset.copy)
+    .then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy email', 1500); })
+    .catch(() => location.href = `mailto:${b.dataset.copy}`));
+}
+</script>
 </body>
 </html>
