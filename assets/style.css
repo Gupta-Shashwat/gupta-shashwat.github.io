@@ -64,8 +64,13 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .c-cl { --c: var(--cl); }
 
 .card {
-  position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 20px;
+  position: relative; isolation: isolate; overflow: hidden; border: 1px solid var(--line); border-radius: 20px;
   background: linear-gradient(rgb(255 255 255 / .045), rgb(255 255 255 / .012)); transition: border-color .3s;
+  &::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .3s;
+    background: radial-gradient(360px circle at var(--x, 50%) var(--y, 0), color-mix(in srgb, var(--c, #fff) 13%, transparent), transparent 70%);
+  }
+  &:hover { border-color: color-mix(in srgb, var(--c, #fff) 30%, transparent); &::before { opacity: 1; } }
 }
 
 main > section { padding-block: clamp(44px, 7vw, 84px); }
