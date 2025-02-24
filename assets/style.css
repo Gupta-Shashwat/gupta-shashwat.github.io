@@ -74,12 +74,12 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   &:hover { border-color: color-mix(in srgb, var(--c, #fff) 30%, transparent); &::before { opacity: 1; } }
 }
 
-main > section { padding-block: clamp(44px, 7vw, 84px); }
+main > section { padding-block: clamp(28px, 4vw, 48px); }
 .hero {
-  display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center;
-  padding-block: clamp(56px, 9vw, 110px) clamp(32px, 5vw, 56px);
+  display: grid; grid-template-columns: 1.45fr 1fr; gap: clamp(32px, 5vw, 64px); align-items: center;
+  padding-block: clamp(56px, 8vw, 96px) clamp(24px, 3vw, 40px);
   .label { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); }
-  h1 { margin: 22px 0 18px; font-size: clamp(2.3rem, 5vw, 4rem); }
+  h1 { margin: 22px 0 18px; font-size: clamp(2.2rem, 4.3vw, 3.5rem); }
   h1 span { background: linear-gradient(90deg, var(--c), color-mix(in oklab, var(--c), #fff 45%)); background-clip: text; color: transparent; }
   .ai { --c: var(--ai); }
   .be { --c: var(--be); }
@@ -145,7 +145,7 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
 
 .jobs {
   display: grid; gap: 12px;
-  li { display: grid; grid-template-columns: 1.1fr 1.6fr auto; gap: 24px; align-items: center; padding: 20px 24px; }
+  li { display: grid; grid-template-columns: 1.3fr 1.5fr auto; gap: 24px; align-items: center; padding: 20px 24px; }
   h3 { font-size: 1.04rem; }
   div p, time { color: var(--dim); font: .8rem var(--mono); }
   li > p { color: var(--muted); font-size: .93rem; }
@@ -164,7 +164,7 @@ main > section { padding-block: clamp(44px, 7vw, 84px); }
   p { color: var(--muted); font-size: .92rem; }
 }
 .contact {
-  text-align: center; padding-block: clamp(64px, 10vw, 120px);
+  text-align: center; padding-block: clamp(56px, 8vw, 96px);
   background: radial-gradient(560px 260px at 50% 55%, rgb(79 224 192 / .08), transparent 70%);
   h2 { margin: 16px 0 14px; font-size: clamp(2.4rem, 6vw, 4.4rem); background: linear-gradient(#fff, #8d94a2); background-clip: text; color: transparent; }
   .row { justify-content: center; margin-top: 30px; }
