@@ -15,17 +15,26 @@
 *, ::before, ::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 90px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-body {
-  margin: 0; color: var(--text); font: 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased;
-  background: radial-gradient(900px 520px at 10% -10%, rgb(169 155 255 / .16), transparent 60%),
-    radial-gradient(800px 480px at 100% 4%, rgb(79 224 192 / .09), transparent 60%), var(--bg);
-}
+body { margin: 0; color: var(--text); background: var(--bg); font: 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
 body::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: linear-gradient(rgb(255 255 255 / .028) 1px, transparent 1px) 0 0 / 56px 56px,
     linear-gradient(90deg, rgb(255 255 255 / .028) 1px, transparent 1px) 0 0 / 56px 56px;
   mask-image: radial-gradient(ellipse 80% 60% at 50% 0, #000, transparent);
 }
+.bg {
+  position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none;
+  i { position: absolute; width: 70vmax; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, var(--c), transparent); animation: float 26s ease-in-out infinite alternate; }
+  i:nth-child(1) { --c: rgb(169 155 255 / .3); left: -22vmax; top: -32vmax; }
+  i:nth-child(2) { --c: rgb(79 224 192 / .17); right: -26vmax; top: 4vh; animation-duration: 32s; animation-delay: -10s; }
+  i:nth-child(3) { --c: rgb(255 180 85 / .12); left: 20vw; bottom: -42vmax; animation-duration: 38s; animation-delay: -20s; }
+  &::after {
+    content: ""; position: absolute; inset: 0; opacity: .07;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+@keyframes float { 50% { translate: 12vmax 9vmax; scale: 1.2; } to { translate: -5vmax 16vmax; scale: .9; } }
+@media (prefers-reduced-motion: reduce) { .bg i, .caret { animation: none; } }
 ::selection { background: rgb(169 155 255 / .35); }
 a { color: inherit; }
 :focus-visible { outline: 2px solid var(--be); outline-offset: 3px; border-radius: 6px; }
