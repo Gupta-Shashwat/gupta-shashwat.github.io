@@ -1,0 +1,7 @@
+.contact {
+  text-align: center; padding-block: clamp(56px, 8vw, 96px);
+  background: radial-gradient(560px 260px at 50% 55%, rgb(79 224 192 / .08), transparent 70%);
+  h2 { margin: 16px 0 14px; font-size: clamp(2.4rem, 6vw, 4.4rem); background: linear-gradient(#fff, #8d94a2); background-clip: text; color: transparent; }
+  .row { justify-content: center; margin-top: 30px; }
+}
+.mail { font: clamp(1rem, 2.2vw, 1.3rem) var(--mono); text-decoration-color: var(--dim); text-underline-offset: 6px; }

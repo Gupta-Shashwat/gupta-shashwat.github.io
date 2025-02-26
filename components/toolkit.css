@@ -1,0 +1,7 @@
+.kit {
+  margin: 0;
+  div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 0; border-top: 1px solid var(--line); }
+  dt { width: 110px; color: var(--dim); font: .74rem var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+  dd { margin: 0; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); font-size: .86rem; }
+}
+@media (width <= 600px) { .kit dt { width: 100%; } }

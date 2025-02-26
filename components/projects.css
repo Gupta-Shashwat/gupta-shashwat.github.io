@@ -1,0 +1,25 @@
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.project {
+  padding: 28px; --c: var(--ai);
+  & + & { --c: var(--be); }
+  .meta { color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  h3 { margin: 12px 0 8px; font-size: 1.5rem; letter-spacing: -.02em; }
+  > p { color: var(--muted); }
+}
+.flow {
+  display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 22px 0;
+  li { position: relative; padding: 7px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); font-size: .82rem; }
+  li + li::before { content: "→"; position: absolute; left: -18px; color: var(--dim); }
+  .on { border-color: color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); }
+}
+.nums {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px;
+  li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--muted); font-size: .8rem; line-height: 1.35; }
+  b { display: block; margin-bottom: 4px; font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; background: linear-gradient(90deg, var(--c), color-mix(in oklab, var(--c), #fff 40%)); background-clip: text; color: transparent; }
+}
+.tags { display: flex; flex-wrap: wrap; gap: 6px; li { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font: .74rem var(--mono); } }
+@media (width <= 960px) { .projects { grid-template-columns: 1fr; } }
+@media (width <= 600px) {
+  .nums { grid-template-columns: 1fr; }
+  .project { padding: 22px; }
+}

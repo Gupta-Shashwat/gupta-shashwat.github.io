@@ -1,0 +1,7 @@
+.edu {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  .card { display: flex; align-items: center; gap: 20px; padding: 22px 24px; }
+  b { font-size: 2rem; font-weight: 800; letter-spacing: -.03em; background: linear-gradient(90deg, var(--ai), var(--be)); background-clip: text; color: transparent; }
+  p { color: var(--muted); font-size: .92rem; }
+}
+@media (width <= 600px) { .edu { grid-template-columns: 1fr; } }

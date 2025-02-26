@@ -1,0 +1,9 @@
+.stats {
+  display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 20px; background: var(--panel);
+  li { padding: 22px 24px; color: var(--muted); font-size: .88rem; line-height: 1.45; }
+  li + li { border-left: 1px solid var(--line); }
+  b { display: block; margin-bottom: 6px; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; background: linear-gradient(#fff, #9aa1ae); background-clip: text; color: transparent; }
+}
+@media (width <= 960px) {
+  .stats { grid-template-columns: repeat(2, 1fr); li:nth-child(3) { border-left: 0; } li:nth-child(n + 3) { border-top: 1px solid var(--line); } }
+}

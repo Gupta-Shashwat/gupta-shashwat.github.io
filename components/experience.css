@@ -1,0 +1,9 @@
+.jobs {
+  display: grid; gap: 12px;
+  li { display: grid; grid-template-columns: 1.3fr 1.5fr auto; gap: 24px; align-items: center; padding: 20px 24px; }
+  h3 { font-size: 1.04rem; }
+  div p, time { color: var(--dim); font: .8rem var(--mono); }
+  li > p { color: var(--muted); font-size: .93rem; }
+  time { white-space: nowrap; }
+}
+@media (width <= 960px) { .jobs li { grid-template-columns: 1fr; gap: 8px; } }
