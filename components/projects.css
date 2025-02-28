@@ -2,7 +2,10 @@
 .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .project {
   padding: 28px;
-  .meta { color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+  .meta {
+    display: flex; justify-content: space-between; gap: 12px; color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase;
+    a { color: var(--c); text-decoration: none; text-transform: none; letter-spacing: 0; &:hover { text-decoration: underline; } }
+  }
   h3 { margin: 12px 0 8px; font-size: 1.5rem; letter-spacing: -.02em; }
   > p { color: var(--muted); }
 }

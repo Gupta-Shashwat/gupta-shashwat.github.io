@@ -8,7 +8,7 @@ export default function Projects() {
       <div className="projects">
         {projects.map(p => (
           <article key={p.title} className={`card project c-${p.tone}`}>
-            <p className="meta">{p.meta}</p>
+            <p className="meta">{p.meta}{p.link && <a href={p.link}>{new URL(p.link).host} ↗</a>}</p>
             <h3>{p.title}</h3>
             <p>{p.text}</p>
             <ol className="flow">{p.flow.map((step, n) => <li key={step} className={p.hot.includes(n) ? 'on' : undefined}>{step}</li>)}</ol>
