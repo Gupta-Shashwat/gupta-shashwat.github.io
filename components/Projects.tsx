@@ -7,7 +7,7 @@ export default function Projects() {
     <Section id="projects" label="Main projects" title="Production systems I designed and shipped">
       <div className="projects">
         {projects.map(p => (
-          <article key={p.title} className="card project">
+          <article key={p.title} className={`card project c-${p.tone}`}>
             <p className="meta">{p.meta}</p>
             <h3>{p.title}</h3>
             <p>{p.text}</p>

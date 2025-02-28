@@ -6,21 +6,23 @@ export const resume = '/assets/Shashwat_Gupta_Resume.pdf'
 export const stats = [
   ['10,000+', 'interviews a month, screened by AI workflows I built'],
   ['98%', 'PDF extraction accuracy, up from 70%'],
-  ['50 to 70%', 'of company revenue from the platform whose AI services I built'],
+  ['50 to 70%', 'of company revenue from the platform I built'],
   ['$575', 'a month saved on GPU spend'],
 ]
 
 export const projects = [
   {
+    tone: 'ai',
     meta: 'Creatium · Python · FastAPI',
-    title: 'Audiobook platform AI services',
-    text: 'The pipeline that turns book PDFs into synced audiobooks: extraction, speech, alignment and checks.',
+    title: 'Audiobook production platform',
+    text: 'Backend infrastructure and AI services for the platform that turns book PDFs into synced audiobooks: extraction, speech, alignment and checks.',
     flow: ['PDF', 'Extraction agent', 'Text to speech', 'Forced alignment', 'Pronunciation check', 'Audiobook'],
     hot: [1, 4],
     nums: [['50 to 70%', 'of company revenue'], ['98%', 'extraction accuracy'], ['70%', 'faster turnaround']],
     tags: ['RabbitMQ', 'KEDA', 'Mistral OCR', 'Gemini', 'Claude', 'Whisper', 'wav2vec2'],
   },
   {
+    tone: 'be',
     meta: 'Neusort · Node.js · WebRTC',
     title: 'Live AI interview platform',
     text: 'Real-time interviews between candidates, interviewers and AI bots, with automated screening and scoring.',
@@ -28,6 +30,16 @@ export const projects = [
     hot: [3, 5],
     nums: [['10,000+', 'interviews a month'], ['<100 ms', 'media latency'], ['3-way', 'live sessions with AI bots']],
     tags: ['Socket.io', 'Mediasoup', 'Azure VMs', 'GitHub Actions', 'AI scoring'],
+  },
+  {
+    tone: 'cl',
+    meta: 'Creatium · Python · Serverless GPU',
+    title: 'Pronunciation checker for AI narration',
+    text: 'A GPU service that checks AI-generated narration against the book text and flags mispronounced words down to the phoneme, so reviewers only listen where it matters.',
+    flow: ['Audio and script', 'Forced alignment', 'Phoneme scoring', 'Free decode', 'Whisper re-scoring', 'Flagged words'],
+    hot: [2, 4],
+    nums: [['52% → 100%', 'recall on labelled mispronunciations'], ['~10%', 'sentence-level false positives'], ['189k', 'words in its proper-noun lexicon']],
+    tags: ['wav2vec2', 'Whisper', 'espeak G2P', 'Cerebrium', 'Scale to zero'],
   },
 ]
 
@@ -69,13 +81,13 @@ export const areas: { id: string; tone: string; label: string; title: string; ca
 ]
 
 export const jobs = [
-  { role: 'AI Engineer II', org: 'Creatium Inc. · Remote', text: 'AI services for an audiobook platform, the Creatium Coach Creator Portal, and the 3-person cloud team.', when: 'Mar 2025 to now' },
+  { role: 'AI Engineer II', org: 'Creatium Inc. · Remote', text: 'Backend infrastructure and AI services for an audiobook platform, the Creatium Coach Creator Portal, and the 3-person cloud team.', when: 'Mar 2025 to now' },
   { role: 'Founding Engineer (Software Developer Intern)', org: 'Neusort · Lucknow', text: 'Real-time backend, AI interview workflows and the media servers behind 10,000+ interviews a month.', when: 'Dec 2023 to Mar 2025' },
 ]
 
 export const toolkit = {
   Languages: ['Python', 'TypeScript', 'JavaScript', 'SQL'],
-  AI: ['LLM agents and tool calling', 'MCP', 'LangChain', 'LLM evaluation', 'OCR', 'Whisper', 'wav2vec2', 'YOLO fine-tuning'],
+  AI: ['LLM agents and tool calling', 'MCP', 'LangGraph', 'LLM evaluation', 'OCR', 'Whisper', 'wav2vec2', 'YOLO fine-tuning'],
   Backend: ['FastAPI', 'Node.js', 'REST', 'WebSocket', 'WebRTC', 'RabbitMQ', 'Redis'],
   Cloud: ['Kubernetes', 'Helm', 'ArgoCD', 'KEDA', 'Docker', 'Terraform', 'GitHub Actions', 'GCP', 'AWS', 'Azure'],
   Data: ['PostgreSQL', 'MongoDB', 'OpenSearch'],

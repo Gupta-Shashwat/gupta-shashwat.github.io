@@ -1,7 +1,7 @@
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.project:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .project {
-  padding: 28px; --c: var(--ai);
-  & + & { --c: var(--be); }
+  padding: 28px;
   .meta { color: var(--dim); font: .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }
   h3 { margin: 12px 0 8px; font-size: 1.5rem; letter-spacing: -.02em; }
   > p { color: var(--muted); }

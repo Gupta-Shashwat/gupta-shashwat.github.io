@@ -9,7 +9,7 @@ const about: [string, ReactNode][] = [
   ['now', <>Creatium <em># since Mar 2025</em></>],
   ['before', 'Neusort, founding team'],
   ['focus', <>[<i>AI systems</i>, <i>backend</i>, <i>cloud</i>]</>],
-  ['stack', '[Python, TypeScript, Node.js,\n        FastAPI, LangChain, Kubernetes]'],
+  ['stack', '[Python, TypeScript, Node.js,\n        FastAPI, LangGraph, Kubernetes]'],
   ['degree', 'B.Tech CSE, CGPA 9.18'],
 ]
 
